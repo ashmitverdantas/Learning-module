@@ -1,4 +1,4 @@
-this is a learning text
+This is a learning text.
 
 
 
